@@ -4,6 +4,10 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@intlify/vite-plugin-vue-i18n>@intlify/shared': 11.0.0-rc.1
+  '@intlify/vite-plugin-vue-i18n>@intlify/bundle-utils': 7.0.0
+
 importers:
 
   .:
@@ -112,8 +116,8 @@ importers:
         specifier: ^0.20.2
         version: 0.20.2(@vueuse/head@0.7.13(vue@3.5.13(typescript@4.9.5)))(critters@0.0.16)(vite@3.2.11(@types/node@18.19.79)(terser@5.39.0))(vue-router@4.5.0(vue@3.5.13(typescript@4.9.5)))(vue@3.5.13(typescript@4.9.5))
       vite-ssg-sitemap:
-        specifier: ^0.3.2
-        version: 0.3.2
+        specifier: ^0.9.0
+        version: 0.9.0
       vitest:
         specifier: ^0.18.0
         version: 0.18.1(jsdom@20.0.3)(terser@5.39.0)
@@ -703,6 +707,7 @@ packages:
   '@intlify/vite-plugin-vue-i18n@5.0.1':
     resolution: {integrity: sha512-+LAUdm5PxGtLrUYgD2Wg9SINmLmhZqrcTnzccfqopca5NvaXWOPnQR4cQOkn82qLuyjWdCYC1BoqMHWBWX/MyQ==}
     engines: {node: '>= 14.6'}
+    deprecated: This package no longer supported. About maintenance status, see https://github.com/intlify/bundle-tools?tab=readme-ov-file#-packages
     peerDependencies:
       petite-vue-i18n: '*'
       vite: ^2.9.0 || ^3.0.0
@@ -2645,6 +2650,7 @@ packages:
   source-map@0.8.0-beta.0:
     resolution: {integrity: sha512-2ymg6oRBpebeZi9UUNsgQ89bhx01TcTkmNTGnNO88imTmbSgy4nfujrgVEFKWpMTEGA11EDkTt7mqObTPdigIA==}
     engines: {node: '>= 8'}
+    deprecated: The work that was done in this beta branch won't be included in future versions
 
   sourcemap-codec@1.4.8:
     resolution: {integrity: sha512-9NykojV5Uih4lgo5So5dtw+f0JgJX30KCNI8gwhz2J9A15wD0Ml6tjHKwf6fTSa6fAdVBdZeNOs9eJ71qCk8vA==}
@@ -2991,8 +2997,8 @@ packages:
       vite: ^3.0.0 || ^4.0.0
       vue: ^2.7.0 || ^3.2.24
 
-  vite-ssg-sitemap@0.3.2:
-    resolution: {integrity: sha512-udsHc11VYQLSy/Zy6efKHnU/ABozGUz84Z9GqmrD8MaB2HCezqFVFAJukwZaxBzcEjy1jFXfNCIcT8J6LefpWw==}
+  vite-ssg-sitemap@0.9.0:
+    resolution: {integrity: sha512-C5XCa+oPET2w/re92L9o7je4LMsKJDOC/TI6klo0xAi72nlgQKa7rt9cOYMZxgAsAJUhk+c6RYPTRc73xvn1vw==}
 
   vite-ssg@0.20.2:
     resolution: {integrity: sha512-XtBgJEDrN9cL6pgzXvThrTS7Pm5zwZZnBt50EmL/O+QbdhD/ZjCbcp4GmIrWFBWjVBFcgfwgPccmWv3DAF6s/w==}
@@ -6570,7 +6576,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vite-ssg-sitemap@0.3.2: {}
+  vite-ssg-sitemap@0.9.0: {}
 
   vite-ssg@0.20.2(@vueuse/head@0.7.13(vue@3.5.13(typescript@4.9.5)))(critters@0.0.16)(vite@3.2.11(@types/node@18.19.79)(terser@5.39.0))(vue-router@4.5.0(vue@3.5.13(typescript@4.9.5)))(vue@3.5.13(typescript@4.9.5)):
     dependencies:
