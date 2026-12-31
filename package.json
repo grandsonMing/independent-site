@@ -62,8 +62,14 @@
 		"vite-plugin-vue-layouts": "^0.7.0",
 		"vite-plugin-vue-type-imports": "^0.2.0",
 		"vite-ssg": "^0.20.2",
-		"vite-ssg-sitemap": "^0.3.2",
+		"vite-ssg-sitemap": "^0.9.0",
 		"vitest": "^0.18.0",
 		"vue-tsc": "^0.38.5"
+	},
+	"pnpm": {
+		"overrides": {
+			"@intlify/vite-plugin-vue-i18n>@intlify/shared": "11.0.0-rc.1",
+			"@intlify/vite-plugin-vue-i18n>@intlify/bundle-utils": "7.0.0"
+		}
 	}
 }
