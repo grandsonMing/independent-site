@@ -1,0 +1,21 @@
+package.json
+  s_068bec8195c402::t_f62ab9885517be 65,68-73
+pnpm-lock.yaml
+  s_068bec8195c402::t_d0ccfdee15736a 7-10,119-120,710,2653,3000-3001,6579
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "b25189c6d974e1d717008f8b6e095ca62ecb132e",
+  "prompts": {},
+  "sessions": {
+    "s_068bec8195c402": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2c3a3128-b212-4aa4-82af-94c65138321b",
+        "model": "MiniMax-M3"
+      },
+      "human_author": "chen.diyu <chen.diyu@cesgroup.com.cn>"
+    }
+  }
+}
