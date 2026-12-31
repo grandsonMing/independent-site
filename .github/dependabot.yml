@@ -9,9 +9,9 @@ updates:
   open-pull-requests-limit: 10
   rebase-strategy: "auto"
   reviewers:
-    - 671662989
+    - "671662989"
   assignees:
-    - 671662989
+    - "671662989"
   commit-message:
     prefix: fix
     prefix-development: chore
@@ -25,9 +25,9 @@ updates:
   open-pull-requests-limit: 10
   rebase-strategy: "auto"
   reviewers:
-    - 671662989
+    - "671662989"
   assignees:
-    - 671662989
+    - "671662989"
   commit-message:
     prefix: fix
     prefix-development: chore
